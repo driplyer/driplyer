@@ -10,24 +10,22 @@
   <img src="https://komarev.com/ghpvc/?username=driplyer&label=PROFILE+VIEWS&color=10B981&style=flat-square" alt="Profile views" />
 </p>
 
-<h2 align="center">🧑‍💻 About Me</h2>
+<h2 align="center">🔎 About Me</h2>
 
 Hey what's up !
 My real name is Zakaria Hocini otherwise known as Driplyer online. Nice to meet you behind the screen. Make sure to follow us to stay updated about new stuff we make {:
 
-```python
-class Driplyer:
-    pronouns = "he/him"
-    role = "Game Programmer"
-    location = "France, Paris"
-    current_focus = "BlueReforge Studios"
-    learning = "Rust"
-    reach_me = "driplyer@bluereforge.net"
-    fun_fact = "If it works. Don't ever touch it ⚠"
-    stack = ["Git", "GitHub", "JavaScript", "TypeScript", "Java", "C++"]
-
-    def say_hi(self):
-        print("Thanks for stopping by! 👋")
+```ts
+const driplyer = {
+  pronouns: "he/him",
+  role: "Game Programmer",
+  location: "France, Paris",
+  currentFocus: "BlueReforge Studios",
+  learning: "Rust",
+  reachMe: "driplyer@bluereforge.net",
+  funFact: "If it works. Don't ever touch it ⚠",
+  stack: ["Git", "GitHub", "JavaScript", "TypeScript", "Java", "C++"],
+};
 ```
 
 <h2 align="center">🛠️ Tech Stack</h2>
@@ -124,10 +122,6 @@ class Driplyer:
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <a href="http://localhost:3000/terminal" target="_blank"><img src="http://localhost:3000/api/neofetch?user=driplyer&theme=aura&border=true" alt="Driplyer's terminal card" /></a>
-</p>
-
-<p align="center">
   <img src="http://localhost:3000/api/stats?user=driplyer&theme=aura&border=true" alt="Driplyer's GitHub stats" height="165" />
   <img src="http://localhost:3000/api/top-langs?user=driplyer&theme=aura&border=true" alt="Top languages" height="165" />
 </p>
@@ -164,8 +158,8 @@ class Driplyer:
 <h2 align="center">☕ Support Me</h2>
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/driplyer" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" hspace="3" vspace="3" /></a>
-  <a href="https://ko-fi.com/driplyer" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" hspace="3" vspace="3" /></a>
+  <a href="" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" hspace="3" vspace="3" /></a>
+  <a href="" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" hspace="3" vspace="3" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:3B82F6&height=120&section=footer" alt="Footer" width="100%" />
