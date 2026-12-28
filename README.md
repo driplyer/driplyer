@@ -122,11 +122,6 @@ const driplyer = {
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img src="http://localhost:3000/api/stats?user=driplyer&theme=aura&border=true" alt="Driplyer's GitHub stats" height="165" />
-  <img src="http://localhost:3000/api/top-langs?user=driplyer&theme=aura&border=true" alt="Top languages" height="165" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=driplyer&theme=aura&hide_border=false" alt="GitHub streak" />
 </p>
 
